@@ -1,0 +1,78 @@
+[
+  {
+    "id": "LV-2401",
+    "studentName": "Aarav Krishnan",
+    "registerNumber": "CSE23041",
+    "department": "Computer Science",
+    "year": "III Year",
+    "type": "Medical",
+    "startDate": "2026-04-08",
+    "endDate": "2026-04-10",
+    "reason": "Viral fever and doctor-advised rest for three days.",
+    "submittedAt": "2026-04-06T08:40:00",
+    "status": "Pending",
+    "currentStage": "Professor",
+    "approvals": {
+      "Professor": "Pending",
+      "HOD": "Pending",
+      "Principal": "Pending"
+    }
+  },
+  {
+    "id": "LV-2402",
+    "studentName": "Nisha Varma",
+    "registerNumber": "ECE22118",
+    "department": "Electronics",
+    "year": "IV Year",
+    "type": "On Duty",
+    "startDate": "2026-04-12",
+    "endDate": "2026-04-13",
+    "reason": "Representing the college at the state-level embedded systems hackathon.",
+    "submittedAt": "2026-04-05T14:15:00",
+    "status": "Pending",
+    "currentStage": "HOD",
+    "approvals": {
+      "Professor": "Approved",
+      "HOD": "Pending",
+      "Principal": "Pending"
+    }
+  },
+  {
+    "id": "LV-2403",
+    "studentName": "Diya Reddy",
+    "registerNumber": "CIV24007",
+    "department": "Civil",
+    "year": "II Year",
+    "type": "Family Event",
+    "startDate": "2026-04-15",
+    "endDate": "2026-04-16",
+    "reason": "Attending elder sibling wedding ceremony in hometown.",
+    "submittedAt": "2026-04-04T10:05:00",
+    "status": "Approved",
+    "currentStage": "Completed",
+    "approvals": {
+      "Professor": "Approved",
+      "HOD": "Approved",
+      "Principal": "Approved"
+    }
+  },
+  {
+    "id": "LV-2404",
+    "studentName": "Harish Kumar",
+    "registerNumber": "MEC23102",
+    "department": "Mechanical",
+    "year": "III Year",
+    "type": "Personal",
+    "startDate": "2026-04-09",
+    "endDate": "2026-04-09",
+    "reason": "Need to attend a passport verification appointment.",
+    "submittedAt": "2026-04-06T09:20:00",
+    "status": "Rejected",
+    "currentStage": "Professor",
+    "approvals": {
+      "Professor": "Rejected",
+      "HOD": "Pending",
+      "Principal": "Pending"
+    }
+  }
+]
